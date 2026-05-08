@@ -1,0 +1,230 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules/
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs
+build/
+out/
+dist/
+dist-ssr
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional eslint cache
+.eslintcache
+
+# Testing
+coverage/
+*.lcov
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+.parcel-cache/
+
+# React-specific
+.vite/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Yarn
+.yarn/
+.pnp.*
+
+# Vercel
+.vercel
+
+# Serverless
+.serverless/
+
+# Turbo
+.turbo/
+
+# Storybook
+storybook-static/
+
+# Test results
+test-results/
+junit.xml
+
+# Playwright
+playwright-report/
+test-results/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+logs
+.log
+
+# Monorepo files
+.pncommit
+.nyc_output
+
+# Environment
+.env
+.env.*
+
+# Optional npm cache
+.npm
+
+# Locks
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Docs
+docs/.vitepress/cache
+docs/.vitepress/dist
+
+# Generated files
+*.gen.*
+*.generated.*
+
+# IDE
+.vscode
+test-results/
+*.class
+
+# Build system
+*.tsbuildinfo
+
+# Temporary directories
+.temp/
+.cache/
+
+# Debugging
+.vscode-test/
+
+# Yarn PnP
+.pnp.*
+.yarn.lock
+
+# npm
+.nyc_output
+
+# Jest
+jest
+
+# Parcel
+.parcel-cache/
+
+# Rollup
+dist/
+.esm/
+
+# Server directories
+.server/
+
+# Electron output
+dist_electron/
+
+# Coverage
+coverage/
+
+# Gatsby
+.gatsby-cache/
+
+# Grunt
+grunt.log
+
+# Pids
+*.pid
+*.seed
+*.pid.lock
+
+# Compiled binary addons
+build/Release
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# TypeScript v1 declaration files
+typings/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+.env.test
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# Angular
+.editorconfig
+.angular/
+
+# Custom
+.env.local
+.env.production
+.env.staging
+.env.development
+
+# Automation
+semaphore/
+
+# Prisma
+prisma/.env
+
+# Docker
+.docker
+
+# Local history
+.history/
+
+# Misc
+*.tsbuildinfo
